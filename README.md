@@ -56,10 +56,6 @@ The page has no build dependencies. Fonts load from Google Fonts, and the math i
 
 After editing `hessian_explorer.html`, run `./build_site.sh` to regenerate `index.html`.
 
-## Hosting on GitHub Pages
-
-Push the repository, then go to **Settings → Pages** and set the source to the `main` branch, root folder. The page is then served at `https://<user>.github.io/<repo>/`.
-
 ## Citation
 
 If you use this in teaching or a talk, please cite it (GitHub's "Cite this repository" button gives BibTeX):
