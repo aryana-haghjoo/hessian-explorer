@@ -1,4 +1,23 @@
+<div align="center">
+
 # The Hessian, interactive
+
+**Drag a patch over a surface and watch its curvature: the Hessian, its eigenvalues and eigenvectors, live**
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24800237.svg)](https://doi.org/10.5281/zenodo.24800237)
+[![Release](https://img.shields.io/github/v/release/aryana-haghjoo/hessian-explorer)](https://github.com/aryana-haghjoo/hessian-explorer/releases)
+[![Demo](https://img.shields.io/badge/demo-live-3b8a55.svg)](https://aryana-haghjoo.github.io/hessian/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES2020-f7df1e.svg?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-single%20file-e34f26.svg?logo=html5&logoColor=white)](https://github.com/aryana-haghjoo/hessian-explorer/blob/main/hessian_explorer.html)
+[![MathML](https://img.shields.io/badge/math-MathML-8a2be2.svg)](https://developer.mozilla.org/docs/Web/MathML)
+[![Install](https://img.shields.io/badge/install-none%2C%20runs%20in%20the%20browser-brightgreen.svg)](https://aryana-haghjoo.github.io/hessian/)
+[![Python](https://img.shields.io/badge/python-GIF%20script-3776ab.svg?logo=python&logoColor=white)](https://github.com/aryana-haghjoo/hessian-explorer/blob/main/hessian_movie.py)
+[![Last commit](https://img.shields.io/github/last-commit/aryana-haghjoo/hessian-explorer)](https://github.com/aryana-haghjoo/hessian-explorer/commits/main)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/aryana-haghjoo/hessian-explorer/blob/main/LICENSE)
+
+</div>
+
+---
 
 An interactive explorer for the Hessian matrix, H = J(∇f). Drag a patch over a surface and watch the Hessian, its eigenvalues, the eigenvector arrows, and the bowl / dome / saddle label update live.
 
@@ -40,6 +59,12 @@ After editing `hessian_explorer.html`, run `./build_site.sh` to regenerate `inde
 ## Hosting on GitHub Pages
 
 Push the repository, then go to **Settings → Pages** and set the source to the `main` branch, root folder. The page is then served at `https://<user>.github.io/<repo>/`.
+
+## Citation
+
+If you use this in teaching or a talk, please cite it (GitHub's "Cite this repository" button gives BibTeX):
+
+> Haghjoo, A. 2026, *The Hessian, interactive*, Zenodo, https://doi.org/10.5281/zenodo.24800237
 
 ## License
 

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "The Hessian, interactive"
+version: 1.0.0
+date-released: 2026-12-03
+authors:
+  - family-names: Haghjoo
+    given-names: Aryana
+    orcid: "https://orcid.org/0009-0006-3071-7143"
+    affiliation: "Department of Physics and Astronomy, University of California Riverside"
+doi: 10.5281/zenodo.24800237
+license: MIT
+repository-code: "https://github.com/aryana-haghjoo/hessian-explorer"
+url: "https://aryana-haghjoo.github.io/hessian/"
+keywords: [hessian, optimization, curvature, eigenvalues, interactive, visualization]
